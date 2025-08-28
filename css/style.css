@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 1rem;
+    background: #f0f8ff; /* celeste muy claro */
+    color: #333;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border-radius: 8px;
+    color: #444;
+}
+
+.card {
+    background: #ffffff;
+    padding: 2rem;
+    margin: 1rem auto;
+    border-radius: 10px;
+    border: 2px solid #79a9d1;
+    max-width: 500px;
+}
+
+form input, form select, form button {
+    width: 100%;
+    padding: 0.6rem;
+    margin: 0.5rem 0;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+form input:focus, form select:focus {
+    border: 2px solid #42a5f5; 
+    outline: none;
+}
+
+form button {
+    background: #4caf50; 
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form button:hover {
+    background: #388e3c; 
+}
+
+/* Resultados */
+#resultados h3 {
+    margin-top: 0;
+    color: #2196f3; 
+}

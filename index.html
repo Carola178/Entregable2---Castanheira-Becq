@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta Saludable</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+    <h1>¿Qué tan saludable sos?</h1>
+    <p>Completá esta encuesta y descubrilo</p>
+    </header>
+
+    <main>
+    <form id="encuestaForm" class="card">
+    <input type="text" name="nombre" placeholder="Nombre" required />
+    <input type="number" name="edad" placeholder="Edad" required />
+    <input type="number" name="ejercicio" placeholder="Días de ejercicio/semana" required />
+    <input type="number" name="suenio" placeholder="Horas de sueño/noche" required />
+    <input type="number" name="agua" placeholder="Litros de agua/día" required />
+    <input type="number" name="pantallas" placeholder="Horas frente a pantallas" required />
+
+    <label>¿Fumás?
+        <select name="fuma">
+        <option value="no">No</option>
+        <option value="si">Sí</option>
+        </select>
+    </label>
+
+    <label>¿Tomás alcohol +2 veces/semana?
+        <select name="alcohol">
+        <option value="no">No</option>
+        <option value="si">Sí</option>
+        </select>
+    </label>
+
+    <input type="number" name="frutas" placeholder="Porciones de frutas/verduras/día" required />
+    
+    <button type="submit">Enviar encuesta</button>
+    </form>
+
+    <section id="resultados" class="card"></section>
+</main>
+
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
